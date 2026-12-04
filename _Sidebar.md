@@ -1,0 +1,12 @@
+**Tether Link**
+- [[Home]]
+- [[Getting Started]]
+- [[Phone App]]
+- [[Video Calls]]
+- [[Notifications]]
+- [[Self-Hosting Servers]]
+- [[Privacy and Security]]
+- [[Platforms and Limits]]
+- [[Troubleshooting]]
+- [[FAQ]]
+- [[Building and Testing]]
